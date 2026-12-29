@@ -13,8 +13,7 @@ class Solution {
             rev = rev * 10 + ld;
             x = x/10;
         }
-        if(og==rev) return true;
-        return false;
+        return og==rev;
         
     }
 }
